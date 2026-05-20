@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Apply to join Practiscale — Submit your application in 2 minutes.">
+    <title>Apply — Practiscale Careers</title>
+    <link rel="icon" type="image/png" href="assets/app-icon.png">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ========== NAVIGATION ========== -->
+    <nav class="nav">
+        <a href="index.html" class="nav-logo">
+            <div class="logo-wrap"><img src="assets/logo-clean.png" alt="Practiscale"></div>
+            <span class="nav-logo-text">practi<span>scale</span></span>
+        </a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="jobs.html">Open Roles</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="apply.html" class="nav-cta active">Apply Now</a></li>
+        </ul>
+        <button class="nav-toggle" aria-label="Menu">☰</button>
+    </nav>
+
+    <!-- ========== PAGE HEADER ========== -->
+    <header class="page-header">
+        <div class="page-header-eyebrow">— Application · 2 minutes</div>
+        <h1>One form.<br>One real <em>shot.</em></h1>
+        <p class="lede">Fill this out honestly. Cut and paste resumes get ignored. The people we hire are the ones who write a real "why you" — make it count.</p>
+    </header>
+
+    <!-- ========== FORM ========== -->
+    <section class="section" style="padding-top: 4rem;">
+        <div class="form-shell">
+
+            <!-- LEFT: Info -->
+            <div class="form-info reveal">
+                <h3>Before you apply.</h3>
+                <p>We get hundreds of applications a month. Here's what gets you to the top of the pile:</p>
+                <ul class="form-checklist">
+                    <li>Pick the role that actually matches you</li>
+                    <li>Upload a real resume — PDF, max 5MB</li>
+                    <li>Designers + Video Editors: include portfolio link</li>
+                    <li>Closers: be honest about your last 3 years of numbers</li>
+                    <li>Write your "Why You" — it's the most important field</li>
+                </ul>
+                <p style="margin-top: 2rem; font-size: 0.9rem; color: var(--text-dim);">We respond within 5 working days. If you don't hear back, it's a no — but you can apply for a different role in 90 days.</p>
+            </div>
+
+            <!-- RIGHT: Form -->
+            <div class="form-card reveal">
+
+                <!-- Success state (shown after submit) -->
+                <div class="form-success" id="form-success">
+                    <div class="form-success-icon">✓</div>
+                    <h3>Application received.</h3>
+                    <p style="color: var(--text-muted);">We've got it. If you're a fit, we'll be in touch within 5 working days. Good luck.</p>
+                    <a href="index.html" class="btn btn-secondary" style="margin-top: 2rem;">Back to Home</a>
+                </div>
+
+                <!-- Actual form -->
+                <form id="apply-form" novalidate>
+                    <div class="form-group">
+                        <label>Role you're applying for <span class="req">*</span></label>
+                        <select class="form-select" name="role" id="role" required>
+                            <option value="">Select a role...</option>
+                            <option value="closer">B2B Closer · PKR 300K – 1M</option>
+                            <option value="va">Virtual Assistant (Women) · PKR 30K – 150K</option>
+                            <option value="designer">Graphic Designer · Onsite</option>
+                            <option value="editor">Video Editor · Onsite</option>
+                            <option value="crm">CRM Expert (GHL) · Onsite</option>
+                        </select>
+                        <div class="form-error" data-for="role">Please select a role.</div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>First Name <span class="req">*</span></label>
+                            <input type="text" class="form-input" name="firstName" required>
+                            <div class="form-error" data-for="firstName">Required.</div>
+                        </div>
+                        <div class="form-group">
+                            <label>Last Name <span class="req">*</span></label>
+                            <input type="text" class="form-input" name="lastName" required>
+                            <div class="form-error" data-for="lastName">Required.</div>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Email <span class="req">*</span></label>
+                            <input type="email" class="form-input" name="email" required>
+                            <div class="form-error" data-for="email">Valid email required.</div>
+                        </div>
+                        <div class="form-group">
+                            <label>Phone / WhatsApp <span class="req">*</span></label>
+                            <input type="tel" class="form-input" name="phone" placeholder="+92 3XX XXXXXXX" required>
+                            <div class="form-error" data-for="phone">Required.</div>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>City <span class="req">*</span></label>
+                            <input type="text" class="form-input" name="city" placeholder="Rawalpindi, Islamabad, Lahore..." required>
+                            <div class="form-error" data-for="city">Required.</div>
+                        </div>
+                        <div class="form-group">
+                            <label>Years of Experience <span class="req">*</span></label>
+                            <select class="form-select" name="experience" required>
+                                <option value="">Select...</option>
+                                <option value="0">No experience (VA only)</option>
+                                <option value="1">Less than 1 year</option>
+                                <option value="1-3">1 – 3 years</option>
+                                <option value="3-5">3 – 5 years</option>
+                                <option value="5-10">5 – 10 years</option>
+                                <option value="10+">10+ years</option>
+                            </select>
+                            <div class="form-error" data-for="experience">Required.</div>
+                        </div>
+                    </div>
+
+                    <div class="form-group" id="portfolio-group">
+                        <label>Portfolio / Showreel Link <span style="color: var(--text-dim); font-size: 0.75rem;">(required for Designer / Video Editor)</span></label>
+                        <input type="url" class="form-input" name="portfolio" placeholder="https://...">
+                        <div class="form-error" data-for="portfolio">Portfolio is required for this role.</div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Resume / CV <span class="req">*</span></label>
+                        <div class="form-file">
+                            <input type="file" class="form-file-input" name="resume" id="resume" accept=".pdf,.doc,.docx" required>
+                            <div class="form-file-display" id="file-display">
+                                <strong>Click to upload</strong> or drag &amp; drop<br>
+                                <span style="font-size: 0.85rem; color: var(--text-dim);">PDF, DOC, DOCX · Max 5MB</span>
+                            </div>
+                        </div>
+                        <div class="form-error" data-for="resume">Please upload your resume.</div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Why You? <span class="req">*</span></label>
+                        <textarea class="form-textarea" name="whyYou" rows="5" placeholder="What makes you the right person for this role? Be specific. Numbers, stories, results — not buzzwords." required></textarea>
+                        <div class="form-error" data-for="whyYou">Tell us at least a few sentences.</div>
+                    </div>
+
+                    <label class="form-consent">
+                        <input type="checkbox" name="consent" id="consent" required>
+                        <span>I confirm the information above is accurate. I consent to Practiscale storing my application data for hiring purposes. Honest applications only — false claims will be disqualified at the interview stage.</span>
+                    </label>
+                    <div class="form-error" data-for="consent" style="margin-bottom: 1rem;">Please confirm to continue.</div>
+
+                    <button type="submit" class="btn btn-primary form-submit" id="submit-btn">
+                        Submit Application
+                        <span class="btn-arrow">→</span>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <div class="footer-brand-row">
+                    <div class="logo-wrap"><img src="assets/logo-clean.png" alt="Practiscale"></div>
+                    <span class="footer-brand-name">practi<span>scale</span></span>
+                </div>
+                <p>Built for Growth. We help US healthcare providers scale through predictable patient referrals — powered by the best talent in Pakistan.</p>
+            </div>
+            <div>
+                <h4>Careers</h4>
+                <ul>
+                    <li><a href="jobs.html">Open Roles</a></li>
+                    <li><a href="apply.html">Apply Now</a></li>
+                    <li><a href="about.html">Our Culture</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="https://practiscale.com" target="_blank" rel="noopener">Main Website</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Visit</h4>
+                <ul>
+                    <li style="color: var(--text-muted);">Chaklala Scheme 3<br>Rawalpindi</li>
+                    <li style="color: var(--text-muted); margin-top: 0.8rem;">DHA Phase 3<br>Islamabad (Giga Mall)</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <span>© 2026 Practiscale. Built for Growth.</span>
+            <span>Made in Pakistan 🇵🇰 · For the World</span>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/form.js"></script>
+</body>
+</html>
